@@ -1,0 +1,16 @@
+.hero-section {
+    min-height: 90vh;
+    background-image: linear-gradient(rgba(8, 12, 22, 0.75), rgba(8, 12, 22, 0.8)),
+        url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.court-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
